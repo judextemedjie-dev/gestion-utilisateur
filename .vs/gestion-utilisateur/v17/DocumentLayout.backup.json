@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tcomp\\source\\repos\\gestion-utilisateur\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3F796755-72EC-48C8-84BE-62FA86E03E92}|gestion-utilisateur\\gestion-utilisateur.csproj|c:\\users\\tcomp\\source\\repos\\gestion-utilisateur\\gestion-utilisateur\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F796755-72EC-48C8-84BE-62FA86E03E92}|gestion-utilisateur\\gestion-utilisateur.csproj|solutionrelative:gestion-utilisateur\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F796755-72EC-48C8-84BE-62FA86E03E92}|gestion-utilisateur\\gestion-utilisateur.csproj|c:\\users\\tcomp\\source\\repos\\gestion-utilisateur\\gestion-utilisateur\\controller\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F796755-72EC-48C8-84BE-62FA86E03E92}|gestion-utilisateur\\gestion-utilisateur.csproj|solutionrelative:gestion-utilisateur\\controller\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F796755-72EC-48C8-84BE-62FA86E03E92}|gestion-utilisateur\\gestion-utilisateur.csproj|c:\\users\\tcomp\\source\\repos\\gestion-utilisateur\\gestion-utilisateur\\severvice\\iusersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F796755-72EC-48C8-84BE-62FA86E03E92}|gestion-utilisateur\\gestion-utilisateur.csproj|solutionrelative:gestion-utilisateur\\severvice\\iusersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F796755-72EC-48C8-84BE-62FA86E03E92}|gestion-utilisateur\\gestion-utilisateur.csproj|c:\\users\\tcomp\\source\\repos\\gestion-utilisateur\\gestion-utilisateur\\severvice\\usersserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F796755-72EC-48C8-84BE-62FA86E03E92}|gestion-utilisateur\\gestion-utilisateur.csproj|solutionrelative:gestion-utilisateur\\severvice\\usersserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F796755-72EC-48C8-84BE-62FA86E03E92}|gestion-utilisateur\\gestion-utilisateur.csproj|c:\\users\\tcomp\\source\\repos\\gestion-utilisateur\\gestion-utilisateur\\model\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F796755-72EC-48C8-84BE-62FA86E03E92}|gestion-utilisateur\\gestion-utilisateur.csproj|solutionrelative:gestion-utilisateur\\model\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F796755-72EC-48C8-84BE-62FA86E03E92}|gestion-utilisateur\\gestion-utilisateur.csproj|c:\\users\\tcomp\\source\\repos\\gestion-utilisateur\\gestion-utilisateur\\repository\\iusersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F796755-72EC-48C8-84BE-62FA86E03E92}|gestion-utilisateur\\gestion-utilisateur.csproj|solutionrelative:gestion-utilisateur\\repository\\iusersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F796755-72EC-48C8-84BE-62FA86E03E92}|gestion-utilisateur\\gestion-utilisateur.csproj|c:\\users\\tcomp\\source\\repos\\gestion-utilisateur\\gestion-utilisateur\\severvice\\loing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F796755-72EC-48C8-84BE-62FA86E03E92}|gestion-utilisateur\\gestion-utilisateur.csproj|solutionrelative:gestion-utilisateur\\severvice\\loing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F796755-72EC-48C8-84BE-62FA86E03E92}|gestion-utilisateur\\gestion-utilisateur.csproj|c:\\users\\tcomp\\source\\repos\\gestion-utilisateur\\gestion-utilisateur\\repository\\usersrepositoryimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F796755-72EC-48C8-84BE-62FA86E03E92}|gestion-utilisateur\\gestion-utilisateur.csproj|solutionrelative:gestion-utilisateur\\repository\\usersrepositoryimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F796755-72EC-48C8-84BE-62FA86E03E92}|gestion-utilisateur\\gestion-utilisateur.csproj|c:\\users\\tcomp\\source\\repos\\gestion-utilisateur\\gestion-utilisateur\\gestion-utilisateur.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3F796755-72EC-48C8-84BE-62FA86E03E92}|gestion-utilisateur\\gestion-utilisateur.csproj|solutionrelative:gestion-utilisateur\\gestion-utilisateur.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\tcomp\\source\\repos\\gestion-utilisateur\\gestion-utilisateur\\Controller\\UsersController.cs",
+              "RelativeDocumentMoniker": "gestion-utilisateur\\Controller\\UsersController.cs",
+              "ToolTip": "C:\\Users\\tcomp\\source\\repos\\gestion-utilisateur\\gestion-utilisateur\\Controller\\UsersController.cs",
+              "RelativeToolTip": "gestion-utilisateur\\Controller\\UsersController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAAA4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T14:47:46.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IUsersRepository.cs",
+              "DocumentMoniker": "C:\\Users\\tcomp\\source\\repos\\gestion-utilisateur\\gestion-utilisateur\\Repository\\IUsersRepository.cs",
+              "RelativeDocumentMoniker": "gestion-utilisateur\\Repository\\IUsersRepository.cs",
+              "ToolTip": "C:\\Users\\tcomp\\source\\repos\\gestion-utilisateur\\gestion-utilisateur\\Repository\\IUsersRepository.cs",
+              "RelativeToolTip": "gestion-utilisateur\\Repository\\IUsersRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T08:17:20.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsersServiceImpl.cs",
+              "DocumentMoniker": "C:\\Users\\tcomp\\source\\repos\\gestion-utilisateur\\gestion-utilisateur\\Severvice\\UsersServiceImpl.cs",
+              "RelativeDocumentMoniker": "gestion-utilisateur\\Severvice\\UsersServiceImpl.cs",
+              "ToolTip": "C:\\Users\\tcomp\\source\\repos\\gestion-utilisateur\\gestion-utilisateur\\Severvice\\UsersServiceImpl.cs",
+              "RelativeToolTip": "gestion-utilisateur\\Severvice\\UsersServiceImpl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T21:24:31.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IUsersService.cs",
+              "DocumentMoniker": "C:\\Users\\tcomp\\source\\repos\\gestion-utilisateur\\gestion-utilisateur\\Severvice\\IUsersService.cs",
+              "RelativeDocumentMoniker": "gestion-utilisateur\\Severvice\\IUsersService.cs",
+              "ToolTip": "C:\\Users\\tcomp\\source\\repos\\gestion-utilisateur\\gestion-utilisateur\\Severvice\\IUsersService.cs",
+              "RelativeToolTip": "gestion-utilisateur\\Severvice\\IUsersService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T14:36:28.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UsersRepositoryImpl.cs",
+              "DocumentMoniker": "C:\\Users\\tcomp\\source\\repos\\gestion-utilisateur\\gestion-utilisateur\\Repository\\UsersRepositoryImpl.cs",
+              "RelativeDocumentMoniker": "gestion-utilisateur\\Repository\\UsersRepositoryImpl.cs",
+              "ToolTip": "C:\\Users\\tcomp\\source\\repos\\gestion-utilisateur\\gestion-utilisateur\\Repository\\UsersRepositoryImpl.cs",
+              "RelativeToolTip": "gestion-utilisateur\\Repository\\UsersRepositoryImpl.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAEcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T13:22:55.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Users.cs",
+              "DocumentMoniker": "C:\\Users\\tcomp\\source\\repos\\gestion-utilisateur\\gestion-utilisateur\\Model\\Users.cs",
+              "RelativeDocumentMoniker": "gestion-utilisateur\\Model\\Users.cs",
+              "ToolTip": "C:\\Users\\tcomp\\source\\repos\\gestion-utilisateur\\gestion-utilisateur\\Model\\Users.cs",
+              "RelativeToolTip": "gestion-utilisateur\\Model\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T13:06:24.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "gestion-utilisateur.csproj",
+              "DocumentMoniker": "C:\\Users\\tcomp\\source\\repos\\gestion-utilisateur\\gestion-utilisateur\\gestion-utilisateur.csproj",
+              "RelativeDocumentMoniker": "gestion-utilisateur\\gestion-utilisateur.csproj",
+              "ToolTip": "C:\\Users\\tcomp\\source\\repos\\gestion-utilisateur\\gestion-utilisateur\\gestion-utilisateur.csproj",
+              "RelativeToolTip": "gestion-utilisateur\\gestion-utilisateur.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-21T13:00:41.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "loing.cs",
+              "DocumentMoniker": "C:\\Users\\tcomp\\source\\repos\\gestion-utilisateur\\gestion-utilisateur\\Severvice\\loing.cs",
+              "RelativeDocumentMoniker": "gestion-utilisateur\\Severvice\\loing.cs",
+              "ToolTip": "C:\\Users\\tcomp\\source\\repos\\gestion-utilisateur\\gestion-utilisateur\\Severvice\\loing.cs",
+              "RelativeToolTip": "gestion-utilisateur\\Severvice\\loing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T14:41:27.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tcomp\\source\\repos\\gestion-utilisateur\\gestion-utilisateur\\Program.cs",
+              "RelativeDocumentMoniker": "gestion-utilisateur\\Program.cs",
+              "ToolTip": "C:\\Users\\tcomp\\source\\repos\\gestion-utilisateur\\gestion-utilisateur\\Program.cs",
+              "RelativeToolTip": "gestion-utilisateur\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T12:56:35.601Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
